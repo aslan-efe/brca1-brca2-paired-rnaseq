@@ -4,6 +4,8 @@ This project uses public RNA-seq data from 22 patients with ER-positive
 breast cancer to compare BRCA1 and BRCA2 expression between tumor tissue
 and matched adjacent normal tissue.
 
+[View the analysis notebook](brca1_brca2_analysis.ipynb)
+
 ## Key findings
 
 Tumor expression was higher in 17 of 22 patients for BRCA1 and in
